@@ -35,6 +35,7 @@
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; min-height: 100%; }
+  html { background: #0b0709; }
   body {
     color: var(--ink); font: 15px/1.45 var(--body); -webkit-font-smoothing: antialiased;
     background:
@@ -202,7 +203,7 @@
       <div class="tag">Team access</div>
       <div class="lock-panel">
         <input type="text" name="username" value="hottie" autocomplete="username" hidden>
-        <input id="pw" type="password" placeholder="Password" autocomplete="current-password" autocapitalize="characters" required autofocus aria-label="Password">
+        <input id="pw" type="password" placeholder="Password" autocomplete="current-password" autocapitalize="characters" required aria-label="Password">
         <label class="remember"><input type="checkbox" id="remember" checked> Remember this device</label>
         <button class="btn" id="go" type="submit"><span id="goLbl">Check in &rarr;</span></button>
         <div class="err" id="err" role="alert"></div>
