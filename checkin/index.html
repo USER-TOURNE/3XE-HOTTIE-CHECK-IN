@@ -176,6 +176,19 @@
   .loc ol { margin: 6px 0 10px; padding-left: 20px; }
   .loc li { margin: 3px 0; }
   .loc .icon-btn { margin-top: 2px; }
+
+  /* ---------- safety card (matches the on-site sticker) ---------- */
+  .safety { margin: 22px auto 0; max-width: 400px; background: #0b0709; border: 2px solid var(--hot); padding: 20px 18px 18px; text-align: center; }
+  .safety-ring { font: 15px/1.1 var(--display); letter-spacing: .08em; text-transform: uppercase; color: var(--ink); }
+  .safety-brand { font: 34px/1 var(--display); letter-spacing: .01em; margin: 8px 0 16px; color: var(--ink); }
+  .safety-brand span { color: var(--hot); }
+  .safety-qr { display: block; width: 172px; margin: 0 auto; padding: 12px; background: #fff; border: 3px solid var(--hot); }
+  .safety-qr svg { display: block; width: 100%; height: auto; }
+  .safety-text { margin: 14px auto 0; max-width: 300px; font: 600 14px/1.45 var(--body); letter-spacing: .04em; text-transform: uppercase; color: var(--hot); }
+  .safety-text a { color: var(--hot); white-space: nowrap; }
+  .safety-btns { display: flex; gap: 10px; justify-content: center; margin-top: 14px; flex-wrap: wrap; }
+  .safety-btns .icon-btn { text-decoration: none; }
+  #app .safety { margin-top: 18px; }
 </style>
 </head>
 <body>
@@ -194,6 +207,16 @@
         <button class="btn" id="go" type="submit"><span id="goLbl">Check in &rarr;</span></button>
         <div class="err" id="err" role="alert"></div>
       </div>
+      <aside class="safety" aria-label="Safety">
+        <div class="safety-ring">Your safety matters at</div>
+        <div class="safety-brand">E<span>XXX</span>OTICA</div>
+        <a class="safety-qr" href="https://3xevents.com/quicktext.html" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" role="img" aria-label="QR code: notify security" class="segno"><path class="qrline" stroke="#0b0709" d="M0 0.5h7m1 0h2m2 0h2m1 0h1m3 0h2m1 0h7m-29 1h1m5 0h1m1 0h1m1 0h2m1 0h1m3 0h2m3 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m6 0h1m1 0h2m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m4 0h2m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h4m1 0h1m4 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m2 0h1m3 0h1m2 0h1m2 0h2m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h1m1 0h2m4 0h4m-20 1h1m1 0h2m1 0h3m3 0h1m1 0h1m1 0h4m3 0h1m2 0h1m1 0h2m-29 1h3m2 0h1m2 0h1m1 0h5m1 0h1m1 0h2m1 0h4m3 0h1m-29 1h1m1 0h1m1 0h1m1 0h1m2 0h5m2 0h1m4 0h1m1 0h2m1 0h2m-28 1h1m2 0h1m4 0h2m2 0h1m5 0h6m4 0h1m-29 1h1m1 0h6m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1m3 0h1m1 0h2m-26 1h5m2 0h1m2 0h1m2 0h3m2 0h1m2 0h1m3 0h3m-29 1h3m2 0h2m1 0h3m2 0h1m2 0h2m1 0h3m1 0h1m2 0h3m-29 1h1m2 0h2m4 0h1m1 0h2m1 0h3m2 0h6m2 0h1m-27 1h1m1 0h5m6 0h1m1 0h1m1 0h4m1 0h3m1 0h1m-27 1h2m4 0h1m3 0h1m2 0h2m2 0h1m1 0h2m1 0h1m1 0h3m-28 1h1m2 0h13m4 0h1m3 0h1m1 0h1m-25 1h2m4 0h3m1 0h3m2 0h1m1 0h2m2 0h2m1 0h1m-26 1h1m2 0h23m-19 1h2m2 0h1m3 0h1m1 0h1m1 0h1m3 0h5m-29 1h7m1 0h1m3 0h1m1 0h1m2 0h4m1 0h1m1 0h2m1 0h1m-28 1h1m5 0h1m1 0h3m1 0h4m2 0h1m1 0h1m3 0h2m1 0h1m-28 1h1m1 0h3m1 0h1m2 0h1m7 0h1m2 0h5m1 0h2m-28 1h1m1 0h3m1 0h1m1 0h4m1 0h1m1 0h1m2 0h1m2 0h1m2 0h2m2 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m7 0h1m3 0h2m1 0h1m2 0h1m1 0h1m-29 1h1m5 0h1m2 0h1m1 0h1m1 0h4m1 0h1m1 0h2m1 0h1m3 0h1m-28 1h7m1 0h3m3 0h1m1 0h1m1 0h1m1 0h4m1 0h1m1 0h1"/></svg></a>
+        <p class="safety-text">To notify security, scan above code or text &ldquo;SECURE&rdquo; to <a href="sms:+12154451170?&amp;body=SECURE">(215)&nbsp;445-1170</a></p>
+        <div class="safety-btns">
+          <a class="icon-btn" href="sms:+12154451170?&amp;body=SECURE">Text SECURE</a>
+          <a class="icon-btn" href="https://3xevents.com/quicktext.html" target="_blank" rel="noopener">Notify security</a>
+        </div>
+      </aside>
     </form>
   </div>
   <div class="foot"><span>Welcome to the club</span><b>18+</b></div>
@@ -222,6 +245,16 @@
       <button class="icon-btn" id="locRetry" type="button">Try again</button>
     </div>
     <section class="view on" id="view-checkin"></section>
+    <aside class="safety" aria-label="Safety">
+      <div class="safety-ring">Your safety matters at</div>
+      <div class="safety-brand">E<span>XXX</span>OTICA</div>
+      <a class="safety-qr" href="https://3xevents.com/quicktext.html" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" role="img" aria-label="QR code: notify security" class="segno"><path class="qrline" stroke="#0b0709" d="M0 0.5h7m1 0h2m2 0h2m1 0h1m3 0h2m1 0h7m-29 1h1m5 0h1m1 0h1m1 0h2m1 0h1m3 0h2m3 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m6 0h1m1 0h2m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m4 0h2m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h4m1 0h1m4 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m2 0h1m3 0h1m2 0h1m2 0h2m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h1m1 0h2m4 0h4m-20 1h1m1 0h2m1 0h3m3 0h1m1 0h1m1 0h4m3 0h1m2 0h1m1 0h2m-29 1h3m2 0h1m2 0h1m1 0h5m1 0h1m1 0h2m1 0h4m3 0h1m-29 1h1m1 0h1m1 0h1m1 0h1m2 0h5m2 0h1m4 0h1m1 0h2m1 0h2m-28 1h1m2 0h1m4 0h2m2 0h1m5 0h6m4 0h1m-29 1h1m1 0h6m1 0h1m2 0h1m1 0h1m2 0h1m1 0h1m3 0h1m1 0h2m-26 1h5m2 0h1m2 0h1m2 0h3m2 0h1m2 0h1m3 0h3m-29 1h3m2 0h2m1 0h3m2 0h1m2 0h2m1 0h3m1 0h1m2 0h3m-29 1h1m2 0h2m4 0h1m1 0h2m1 0h3m2 0h6m2 0h1m-27 1h1m1 0h5m6 0h1m1 0h1m1 0h4m1 0h3m1 0h1m-27 1h2m4 0h1m3 0h1m2 0h2m2 0h1m1 0h2m1 0h1m1 0h3m-28 1h1m2 0h13m4 0h1m3 0h1m1 0h1m-25 1h2m4 0h3m1 0h3m2 0h1m1 0h2m2 0h2m1 0h1m-26 1h1m2 0h23m-19 1h2m2 0h1m3 0h1m1 0h1m1 0h1m3 0h5m-29 1h7m1 0h1m3 0h1m1 0h1m2 0h4m1 0h1m1 0h2m1 0h1m-28 1h1m5 0h1m1 0h3m1 0h4m2 0h1m1 0h1m3 0h2m1 0h1m-28 1h1m1 0h3m1 0h1m2 0h1m7 0h1m2 0h5m1 0h2m-28 1h1m1 0h3m1 0h1m1 0h4m1 0h1m1 0h1m2 0h1m2 0h1m2 0h2m2 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m7 0h1m3 0h2m1 0h1m2 0h1m1 0h1m-29 1h1m5 0h1m2 0h1m1 0h1m1 0h4m1 0h1m1 0h2m1 0h1m3 0h1m-28 1h7m1 0h3m3 0h1m1 0h1m1 0h1m1 0h4m1 0h1m1 0h1"/></svg></a>
+      <p class="safety-text">To notify security, scan above code or text &ldquo;SECURE&rdquo; to <a href="sms:+12154451170?&amp;body=SECURE">(215)&nbsp;445-1170</a></p>
+      <div class="safety-btns">
+        <a class="icon-btn" href="sms:+12154451170?&amp;body=SECURE">Text SECURE</a>
+        <a class="icon-btn" href="https://3xevents.com/quicktext.html" target="_blank" rel="noopener">Notify security</a>
+      </div>
+    </aside>
   </main>
   <div class="foot"><span>Welcome to the club</span><b>18+</b></div>
 </div>
